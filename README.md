@@ -106,7 +106,7 @@ Aplikasi akan terbuka otomatis di browser: `http://localhost:8501`
 
 ## 📊 Sumber Data
 
-- **Dataset:** Indonesia Air Quality 2014–2025 (94 kota, 23 variabel, bulanan)
+- **Dataset:** Indonesia Air Quality 2014–2025 (94 kota, 23 variabel, bulanan). Link: https://www.kaggle.com/datasets/ashyou09/world-air-pollution-and-aqi-dataset-20142025
 - **GeoJSON:** 38 Provinsi Indonesia
 - **Standar WHO:** PM2.5 ≤ 15 µg/m³ (panduan tahunan 2021)
 
@@ -114,6 +114,7 @@ Aplikasi akan terbuka otomatis di browser: `http://localhost:8501`
 
 ## 👤 Informasi Proyek
 
-- **Jenis:** Proyek Akhir Individu  
+- **Nama:** Muhammad Farhan Saputra
+- **NIM:** 2311532018  
 - **Teknologi:** Python, Streamlit, Folium, Plotly, Pandas  
-- **Luaran:** Aplikasi interaktif + Artikel Ilmiah + Video  
+- **Luaran:** Aplikasi interaktif  
